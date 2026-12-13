@@ -166,3 +166,6 @@ figcaption b{display:block;color:var(--ink);font-family:var(--serif);font-size:2
 /* 頁尾 */
 footer.site{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer.site p{margin:0}
+
+.video-link{margin:.4rem 0 0;font-size:.85rem;text-align:right}
+.video-link a{color:var(--mute)}

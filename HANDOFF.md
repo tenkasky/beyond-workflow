@@ -79,6 +79,11 @@ youtube: ""          # 影片 ID；空字串＝顯示佔位框；刪掉這行＝
 - 找到就把網址 `v=` 後面那串影片 ID 填進文章的 `youtube` 欄位，同時更新 `_data/videos.yml` 對應那筆的 `youtube`。
 - 找不到對應的那一行，就保留 `youtube: ""`（佔位框），並告訴主人。不要自己猜影片。
 - 加上影片也是一次推送，推送就公開，一樣要主人先說可以。
+- 影片嵌入的寫法在 `_includes/youtube.html`，不要改掉這幾點，否則 YouTube 會顯示「影片播放器設定錯誤（錯誤 153）」：
+  - 用 `https://www.youtube.com/embed/影片ID`。
+  - iframe 要有 `referrerpolicy="strict-origin-when-cross-origin"`，`_layouts/default.html` 也有同樣的 `<meta name="referrer">`；不要加 `no-referrer`。
+  - `allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"` 加 `allowfullscreen`。
+  - 播放器下面保留「到 YouTube 觀看」的連結，當備案。
 
 ## 改錯字、更新文章
 
