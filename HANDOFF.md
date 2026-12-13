@@ -66,6 +66,20 @@ youtube: ""          # 影片 ID；空字串＝顯示佔位框；刪掉這行＝
 7. 主人說可以發之後：`git add`、`git commit`、`git push` 到預設分支。
 8. 等一兩分鐘，打開文章網址確認上線，再回報網址。建站失敗就看 repo 的 Actions 分頁的錯誤訊息。
 
+## 影片：Videolink.md
+
+主人的 Obsidian 資料夾 `AI_Knowledge_Base/beyond-workflow` 裡有一個 `Videolink.md`。它是 YouTube 上傳紀錄，每上傳一支影片就多一行，格式像這樣：
+
+```
+- 2026-12-13 22:49｜[影片標題](https://www.youtube.com/watch?v=影片ID)（原始影片檔名.mp4）
+```
+
+- **Videolink.md 不是文章，絕對不要發成文章**，也不要放進 repo。自動發文時把它排除。
+- 發一篇文章時，到 Videolink.md 找對應的那一行：先比標題，標題不同再比影片檔名（例如檔名裡的 EP01 對文章的 ep01）。
+- 找到就把網址 `v=` 後面那串影片 ID 填進文章的 `youtube` 欄位，同時更新 `_data/videos.yml` 對應那筆的 `youtube`。
+- 找不到對應的那一行，就保留 `youtube: ""`（佔位框），並告訴主人。不要自己猜影片。
+- 加上影片也是一次推送，推送就公開，一樣要主人先說可以。
+
 ## 改錯字、更新文章
 
 改好後給主人看差異（diff），主人同意再推送。推送就公開。
