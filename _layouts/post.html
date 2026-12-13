@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="article">
+  <header class="band art-head">
+    <p class="crumb"><a href="{{ '/notes/' | relative_url }}">學習筆記</a><span class="tag">{{ page.topic }}</span></p>
+    <h1>{{ page.title }}</h1>
+    <p class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y 年 %-m 月 %-d 日' }}</time>　約 {{ content | strip_html | size | divided_by: 400 | plus: 1 }} 分鐘讀完</p>
+    {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+  </header>
+  <div class="band art-body">
+    {% if page.demo %}<p class="demo">示範文章：用來看版面，正式上線前換成你的內容。</p>{% endif %}
+    {% if page.youtube != nil %}{% include youtube.html id=page.youtube title=page.title %}{% endif %}
+    <div class="prose">
+{{ content }}
+    </div>
+  </div>
+  <nav class="band pager" aria-label="上一篇與下一篇">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>上一篇</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="nx" href="{{ page.next.url | relative_url }}"><small>下一篇</small>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</article>

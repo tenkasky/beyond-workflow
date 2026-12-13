@@ -1,0 +1,8 @@
+<svg class="logo{% if include.size %} {{ include.size }}{% endif %}" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+  <path d="M26 10 H10 a6 6 0 0 0 -6 6 V34 a6 6 0 0 0 6 6 H28 a6 6 0 0 0 6 -6 V23" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 32 L19 25" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="12" cy="32" r="3.4" fill="currentColor"/>
+  <circle cx="19" cy="25" r="3.4" fill="currentColor"/>
+  <path d="M19 25 C 25 19, 29 14, 37.5 9.5" fill="none" style="stroke:var(--red)" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="40.5" cy="8" r="5" style="fill:var(--red)"/>
+</svg>

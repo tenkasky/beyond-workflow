@@ -1,0 +1,9 @@
+{% if include.id and include.id != "" %}
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ include.id }}" title="{{ include.title | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+{% else %}
+<div class="video empty" role="img" aria-label="影片佔位：之後放 YouTube 影片">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="currentColor"/></svg>
+  <span>影片之後放這裡</span>
+  <small>在文章開頭的 youtube 欄位填上影片 ID 就會出現</small>
+</div>
+{% endif %}

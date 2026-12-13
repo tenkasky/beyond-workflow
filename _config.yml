@@ -1,0 +1,24 @@
+# 流程之外（Beyond Workflow）網站設定
+title: 流程之外
+subtitle: Beyond Workflow
+description: AI 實作、個人作品與影音，之後也會寫讀書心得與知識分享。
+lang: zh-Hant
+timezone: Asia/Taipei
+
+# 網址設定：
+# 如果網站網址是 https://帳號.github.io/ ，baseurl 留空。
+# 如果是 https://帳號.github.io/repo名稱/ ，改成 "/repo名稱"。
+baseurl: "/beyond-workflow"
+url: "https://tenkasky.github.io"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# 文章網址：/notes/檔名裡的英文代稱/
+permalink: /notes/:title/
+
+# 學習筆記的三個主題（文章的 topic 只能填這三個之一）
+topics: [AI 實作, 讀書心得, 知識分享]
+
+exclude: [README.md, HANDOFF.md, Gemfile, Gemfile.lock]

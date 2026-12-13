@@ -1,0 +1,7 @@
+# 每支影片一筆。youtube 填影片 ID（網址 v= 後面那串）；留空就顯示佔位框。
+- title: 我為什麼不讓同一個 AI 包辦所有事？
+  desc: 同名文章的影片版，之後上傳。
+  youtube: ""
+- title: 第二支影片
+  desc: 預留位置。
+  youtube: ""

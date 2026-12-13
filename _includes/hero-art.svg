@@ -1,0 +1,36 @@
+<svg class="art" viewBox="0 0 640 440" role="img" aria-labelledby="art-t">
+  <title id="art-t">一條路線從整齊的流程圖走出去，越過山丘，通往日出</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffb08f" stop-opacity=".55"/><stop offset="1" stop-color="#ffb08f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="440" fill="url(#sky)"/>
+  <circle cx="520" cy="128" r="120" fill="url(#glow)"/>
+  <circle cx="520" cy="128" r="48" style="fill:var(--sun)"/>
+  <path d="M470 120 a50 50 0 0 1 98 0" fill="#fff" opacity=".18"/>
+  <path d="M0 300 C90 250 170 262 260 236 C350 210 420 236 500 214 C560 198 610 206 640 200 V440 H0Z" style="fill:var(--hill1)"/>
+  <path d="M0 352 C110 318 190 330 300 302 C400 278 470 312 560 290 C600 280 625 284 640 282 V440 H0Z" style="fill:var(--hill2)"/>
+  <path d="M300 302 C400 278 470 312 560 290 C600 280 625 284 640 282 V300 C600 300 560 312 470 326 C410 334 360 318 300 302Z" fill="#000" opacity=".12"/>
+  <g class="flow">
+    <g style="fill:var(--node);stroke:var(--node-line)" stroke-width="2">
+      <rect x="36" y="56" width="104" height="46" rx="9"/>
+      <rect x="36" y="140" width="104" height="46" rx="9"/>
+      <rect x="36" y="224" width="104" height="46" rx="9"/>
+      <rect x="180" y="56" width="104" height="46" rx="9"/>
+      <rect x="180" y="140" width="104" height="46" rx="9"/>
+      <rect x="180" y="224" width="104" height="46" rx="9"/>
+    </g>
+    <g style="stroke:var(--node-line)" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M88 102 V140 M88 186 V224 M140 247 H180 M232 224 V186 M232 140 V102"/>
+      <path d="M83 133 l5 7 l5 -7 M83 217 l5 7 l5 -7 M173 242 l7 5 l-7 5 M227 193 l5 -7 l5 7 M227 109 l5 -7 l5 7"/>
+    </g>
+    <g class="lbl" style="fill:var(--node-ink)" text-anchor="middle" font-size="17">
+      <text x="88" y="85">收集</text><text x="88" y="169">整理</text><text x="88" y="253">起草</text>
+      <text x="232" y="253">檢查</text><text x="232" y="169">排程</text><text x="232" y="85">發布</text>
+    </g>
+  </g>
+  <path d="M284 79 C340 79 330 190 392 214 C452 238 470 170 516 134" fill="none" style="stroke:var(--path)" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="284" cy="79" r="7" style="fill:var(--path)"/>
+  <text class="lbl" x="398" y="252" font-size="20" style="fill:var(--node-ink)">之外</text>
+  <path d="M0 400 C120 380 220 392 330 376 C450 360 540 384 640 370 V440 H0Z" style="fill:var(--hill3)"/>
+</svg>

@@ -1,0 +1,12 @@
+<header class="site">
+  <a class="brand" href="{{ '/' | relative_url }}">
+    {% include logo.svg %}
+    <span class="name"><b>{{ site.title }}</b><small>{{ site.subtitle }}</small></span>
+  </a>
+  <nav class="menu scroll" aria-label="主選單">
+    <a href="{{ '/#notes' | relative_url }}">學習筆記</a>
+    <a href="{{ '/#works' | relative_url }}">作品</a>
+    <a href="{{ '/#videos' | relative_url }}">影音</a>
+    <a href="{{ '/#about' | relative_url }}">關於我</a>
+  </nav>
+</header>

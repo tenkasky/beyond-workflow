@@ -1,0 +1,20 @@
+---
+layout: default
+title: 學習筆記
+---
+<section class="band page-head">
+  <h1>學習筆記</h1>
+  <p class="lede">依主題整理：{{ site.topics | join: '、' }}。</p>
+  <nav class="chips scroll" aria-label="跳到主題">
+    {% for t in site.topics %}<a class="chip" href="#topic-{{ forloop.index }}">{{ t }}</a>{% endfor %}
+  </nav>
+</section>
+<section class="band">
+  {% for t in site.topics %}
+  {% assign ps = site.posts | where: "topic", t %}
+  <h2 class="topic" id="topic-{{ forloop.index }}">{{ t }}<small>{{ ps.size }} 篇</small></h2>
+  {% if ps.size > 0 %}
+  <ol class="posts">{% for post in ps %}{% include post-row.html post=post %}{% endfor %}</ol>
+  {% else %}<p class="empty">還沒有文章。</p>{% endif %}
+  {% endfor %}
+</section>

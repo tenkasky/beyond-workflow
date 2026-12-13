@@ -1,0 +1,62 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero-text">
+    <h1>{{ site.title }}</h1>
+    <p class="en">{{ site.subtitle }}</p>
+    <p class="lede">{{ site.description }}</p>
+    <a class="btn" href="#notes">從學習筆記開始</a>
+  </div>
+  <div class="hero-art">{% include hero-art.svg %}</div>
+</section>
+
+<section class="band" id="notes">
+  <div class="head"><h2>學習筆記</h2><a class="more" href="{{ '/notes/' | relative_url }}">依主題看全部</a></div>
+  <div class="chips" role="group" aria-label="依主題篩選">
+    <button type="button" class="chip on" data-topic="">全部</button>
+    {% for t in site.topics %}<button type="button" class="chip" data-topic="{{ t }}">{{ t }}</button>{% endfor %}
+  </div>
+  <ol class="posts">
+    {% for post in site.posts limit: 6 %}{% include post-row.html post=post %}{% endfor %}
+  </ol>
+  <p class="empty" hidden>這個主題還沒有文章。</p>
+</section>
+
+<section class="band tint" id="works">
+  <div class="head"><h2>作品</h2></div>
+  <div class="grid">
+    {% for w in site.data.works %}
+    <article class="work">
+      <div class="cover c{{ forloop.index | modulo: 3 }}" aria-hidden="true"><span>{{ w.title | slice: 0 }}</span></div>
+      <p class="kind">{{ w.kind }}</p>
+      <h3>{% if w.link and w.link != "" %}<a href="{{ w.link }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</h3>
+      <p>{{ w.desc }}</p>
+    </article>
+    {% endfor %}
+  </div>
+  {% if site.data.works[0].sample %}<p class="demo">以上是版面示範，換成你的作品只要改 _data/works.yml。</p>{% endif %}
+</section>
+
+<section class="band" id="videos">
+  <div class="head"><h2>影音</h2></div>
+  <div class="grid vids">
+    {% for v in site.data.videos %}
+    <figure>
+      {% include youtube.html id=v.youtube title=v.title %}
+      <figcaption><b>{{ v.title }}</b>{{ v.desc }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band deep" id="about">
+  <div class="about">
+    {% include logo.svg size="xl" %}
+    <div>
+      <h2>關於我</h2>
+      {% capture about %}{% include about.md %}{% endcapture %}{{ about | markdownify }}
+      <p class="demo">版面示範文字，改 _includes/about.md 就能換成你的介紹。</p>
+    </div>
+  </div>
+</section>

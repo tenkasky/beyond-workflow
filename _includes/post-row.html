@@ -1,0 +1,7 @@
+<li class="post" data-topic="{{ include.post.topic }}">
+  <p class="when"><time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date: '%Y.%m.%d' }}</time><span class="tag">{{ include.post.topic }}</span></p>
+  <div>
+    <a class="t" href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a>
+    {% if include.post.summary %}<p>{{ include.post.summary }}</p>{% endif %}
+  </div>
+</li>
