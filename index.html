@@ -28,14 +28,14 @@ layout: default
   <div class="grid">
     {% for w in site.data.works %}
     <article class="work">
-      <div class="cover c{{ forloop.index | modulo: 3 }}" aria-hidden="true"><span>{{ w.title | slice: 0 }}</span></div>
+      {% if w.youtube and w.youtube != "" %}{% include youtube.html id=w.youtube title=w.title %}{% else %}<div class="cover c{{ forloop.index | modulo: 3 }}" aria-hidden="true"><span>{{ w.title | slice: 0 }}</span></div>{% endif %}
       <p class="kind">{{ w.kind }}</p>
       <h3>{% if w.link and w.link != "" %}<a href="{{ w.link }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</h3>
       <p>{{ w.desc }}</p>
     </article>
     {% endfor %}
   </div>
-  {% if site.data.works[0].sample %}<p class="demo">以上是版面示範，換成你的作品只要改 _data/works.yml。</p>{% endif %}
+  {% assign sample_works = site.data.works | where: "sample", true %}{% if sample_works.size > 0 %}<p class="demo">標示示範的作品是版面示範，換成你的作品只要改 _data/works.yml。</p>{% endif %}
 </section>
 
 <section class="band" id="videos">

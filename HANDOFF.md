@@ -95,7 +95,7 @@ youtube: ""          # 影片 ID；空字串＝顯示佔位框；刪掉這行＝
 
 ## 作品、影音、關於我
 
-- 作品：`_data/works.yml`，每筆有 title、kind、desc、link。第一筆有 `sample: true` 時首頁會顯示「版面示範」提示，換成真作品時刪掉 `sample`。
+- 作品：`_data/works.yml`，每筆有 title、kind、desc、link，可加 youtube（影片 ID），有影片時封面換成播放器。還有任何一筆 `sample: true` 時首頁會顯示「版面示範」提示，換成真作品時刪掉 `sample`。主人說「放在作品一」就是改第一筆。
 - 影音：`_data/videos.yml`，每筆有 title、desc、youtube（影片 ID）。
 - 關於我：`_includes/about.md`，一般 Markdown。換成主人的介紹後，刪掉 `index.html` 裡「版面示範文字」那一行。
 

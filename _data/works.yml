@@ -1,14 +1,17 @@
-# 每個作品一筆。link 可留空。sample: true 只給示範資料用，換成真的作品時刪掉。
-- title: 作品示範一
-  kind: AI 工具
-  desc: 用一句話說明這個作品解決什麼問題。
+# 每個作品一筆。link 可留空。youtube 填影片 ID 時，封面換成影片。
+# sample: true 只給示範資料用，換成真的作品時刪掉。
+- title: 明塵錄｜開篇序幕：織夢閣與白澤
+  kind: 影音作品
+  desc: 《明塵錄》開篇序幕，自然人聲版。
+  youtube: "G_vPi42rfAQ"
   link: ""
-  sample: true
 - title: 作品示範二
   kind: 小實驗
   desc: 寫下做這個實驗時學到的一件事。
   link: ""
+  sample: true
 - title: 作品示範三
   kind: 專案紀錄
   desc: 放一個連結，讓讀者看到成品或過程。
   link: ""
+  sample: true
