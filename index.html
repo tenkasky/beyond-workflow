@@ -25,13 +25,38 @@ layout: default
 
 <section class="band tint" id="works">
   <div class="head"><h2>作品</h2></div>
-  <div class="grid">
+  <div class="works-list">
     {% for w in site.data.works %}
-    <article class="work">
-      {% if w.youtube and w.youtube != "" %}{% include youtube.html id=w.youtube title=w.title %}{% else %}<div class="cover c{{ forloop.index | modulo: 3 }}" aria-hidden="true"><span>{{ w.title | slice: 0 }}</span></div>{% endif %}
-      <p class="kind">{{ w.kind }}</p>
-      <h3>{% if w.link and w.link != "" %}<a href="{{ w.link }}">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</h3>
-      <p>{{ w.desc }}</p>
+    <article class="work work-card">
+      <div class="work-head">
+        <p class="kind">{{ w.kind }}</p>
+        <h3>{% if w.link and w.link != "" %}<a href="{{ w.link }}" target="_blank" rel="noopener">{{ w.title }}</a>{% else %}{{ w.title }}{% endif %}</h3>
+        {% if w.desc and w.desc != "" %}<p class="work-desc">{{ w.desc }}</p>{% endif %}
+      </div>
+      <div class="work-videos{% if w.music_youtube and w.music_youtube != "" %} dual{% endif %}">
+        {% if w.youtube and w.youtube != "" %}
+        <div class="work-video-col">
+          <h4 class="work-subhead">有聲故事版</h4>
+          {% include youtube.html id=w.youtube title=w.title %}
+        </div>
+        {% else %}
+        <div class="cover c{{ forloop.index | modulo: 3 }}" aria-hidden="true"><span>{{ w.title | slice: 0 }}</span></div>
+        {% endif %}
+        {% if w.music_youtube and w.music_youtube != "" %}
+        <div class="work-video-col">
+          <h4 class="work-subhead">純音樂靜心版（古琴洞簫原聲）</h4>
+          {% include youtube.html id=w.music_youtube title=w.title %}
+        </div>
+        {% endif %}
+      </div>
+      {% if w.note_md and w.note_md != "" %}
+      <div class="work-note prose">
+        {{ w.note_md | markdownify }}
+      </div>
+      {% endif %}
+      {% if w.source_url and w.source_url != "" %}
+      <p class="work-source"><strong>來源參考：</strong>本作品改編／靈感參考自 YouTube 頻道 <a href="{{ w.source_url }}" target="_blank" rel="noopener">{{ w.source_label | default: w.source_url }}</a>。</p>
+      {% endif %}
     </article>
     {% endfor %}
   </div>
