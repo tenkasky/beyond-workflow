@@ -1,22 +1,22 @@
 # 每個作品一筆。link 可留空。youtube 填影片 ID 時，封面換成影片。
 # sample: true 只給示範資料用，換成真的作品時刪掉。
-- title: 明塵錄｜開篇序幕：織夢閣與白澤
-  kind: 影音作品
-  desc: 《明塵錄》開篇序幕，自然人聲版。來源參考：YouTube @kejohn7277 頻道。
-  youtube: "G_vPi42rfAQ"
-  link: "https://youtu.be/G_vPi42rfAQ"
-- title: 明塵錄｜立名篇第二幕：紅塵微細種
-  kind: 影音作品
-  desc: 《明塵錄》立名篇第二幕，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
-  youtube: "NY4vcX25ODw"
-  link: "https://youtu.be/NY4vcX25ODw"
-- title: 明塵錄｜立名篇第三幕：虛鏡初現
-  kind: 影音作品
-  desc: 《明塵錄》立名篇第三幕，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
-  youtube: "zyEDAGljbvE"
-  link: "https://youtu.be/zyEDAGljbvE"
 - title: 明塵錄｜織夢閣篇第一章：白瓷稀客
   kind: 影音作品
   desc: 《明塵錄》織夢閣篇第一章，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
   youtube: "ejolNb7YHVA"
   link: "https://youtu.be/ejolNb7YHVA"
+- title: 明塵錄｜立名篇第三幕：虛鏡初現
+  kind: 影音作品
+  desc: 《明塵錄》立名篇第三幕，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
+  youtube: "zyEDAGljbvE"
+  link: "https://youtu.be/zyEDAGljbvE"
+- title: 明塵錄｜立名篇第二幕：紅塵微細種
+  kind: 影音作品
+  desc: 《明塵錄》立名篇第二幕，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
+  youtube: "NY4vcX25ODw"
+  link: "https://youtu.be/NY4vcX25ODw"
+- title: 明塵錄｜開篇序幕：織夢閣與白澤
+  kind: 影音作品
+  desc: 《明塵錄》開篇序幕，自然人聲版。來源參考：YouTube @kejohn7277 頻道。
+  youtube: "G_vPi42rfAQ"
+  link: "https://youtu.be/G_vPi42rfAQ"
