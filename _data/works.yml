@@ -1,22 +1,45 @@
 # 每個作品一筆。link 可留空。youtube 填影片 ID 時，封面換成影片。
 # sample: true 只給示範資料用，換成真的作品時刪掉。
-- title: 明塵錄｜織夢閣篇第一章：白瓷稀客
+- title: "明塵錄｜織夢閣篇第一章：白瓷稀客"
   kind: 影音作品
-  desc: 《明塵錄》織夢閣篇第一章，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
+  desc: "《明塵錄》織夢閣篇第一章，雲端精製版。"
   youtube: "ejolNb7YHVA"
+  music_youtube: "_1LpEnmJ6Ko"
+  note_md: |
+    > 「萬物皆有終點，玩偶亦然；放下執念，殘缺自成溫潤。」
+
+
+    暮色初臨，百年白瓷紳士偶「白澤」踏入老街古董人偶店「織夢閣」，不為修補額角裂紋，只願以茶煙代酒，在店主紀言如水的七弦琴聲中安然長眠。純音樂版推薦於深夜獨處、品茗靜坐或閱讀冥想時循環聆聽。
+    純音樂版畫作章節
+    00:00 序曲・精選封面（白瓷稀客） 00:09 第一畫・織夢稀客（暮色初臨） 01:00 第二畫・茶煙代酒（青燈對坐） 01:51 第三畫・七弦安眠（晨光靜歇）
+  source_url: "https://www.youtube.com/@kejohn7277"
+  source_label: "@kejohn7277"
   link: "https://youtu.be/ejolNb7YHVA"
-- title: 明塵錄｜立名篇第三幕：虛鏡初現
+- title: "明塵錄｜立名篇第二幕：紅塵微細種"
   kind: 影音作品
-  desc: 《明塵錄》立名篇第三幕，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
-  youtube: "zyEDAGljbvE"
-  link: "https://youtu.be/zyEDAGljbvE"
-- title: 明塵錄｜立名篇第二幕：紅塵微細種
-  kind: 影音作品
-  desc: 《明塵錄》立名篇第二幕，雲端精製版。來源參考：YouTube @kejohn7277 頻道。
+  desc: "《明塵錄》立名篇第二幕，雲端精製版。"
   youtube: "NY4vcX25ODw"
+  source_url: "https://www.youtube.com/@kejohn7277"
+  source_label: "@kejohn7277"
   link: "https://youtu.be/NY4vcX25ODw"
-- title: 明塵錄｜開篇序幕：織夢閣與白澤
+- title: "明塵錄｜立名篇第三幕：虛鏡初現"
   kind: 影音作品
-  desc: 《明塵錄》開篇序幕，自然人聲版。來源參考：YouTube @kejohn7277 頻道。
+  desc: "《明塵錄》立名篇第三幕，雲端精製版。"
+  youtube: "zyEDAGljbvE"
+  music_youtube: "ME8q0VtTXbY"
+  note_md: |
+    > 「於虛空中問道，在琉璃鏡裡照見一實一虛。」
+
+    - **推薦聆聽場景**：深度工作、夜間閱讀、寫作放空、3 分鐘靜心留白（全長 02:53）。
+    - **畫作流轉脈絡**：琉璃虛鏡開場 → 畫一・虛空問道 → 畫二・琉璃虛鏡 → 畫三・一實一虛。
+    - **AI 創作履歷**：現代禪意水墨宣紙畫作 × Lyria 古琴洞簫原聲配樂，雲端自動化工作流製作。
+  source_url: "https://www.youtube.com/@kejohn7277"
+  source_label: "@kejohn7277"
+  link: "https://youtu.be/zyEDAGljbvE"
+- title: "明塵錄｜開篇序幕：織夢閣與白澤"
+  kind: 影音作品
+  desc: "《明塵錄》開篇序幕，自然人聲版。"
   youtube: "G_vPi42rfAQ"
+  source_url: "https://www.youtube.com/@kejohn7277"
+  source_label: "@kejohn7277"
   link: "https://youtu.be/G_vPi42rfAQ"
