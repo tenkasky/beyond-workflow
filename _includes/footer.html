@@ -1,4 +1,9 @@
 <footer class="site">
   <p>{% include logo.svg size="sm" %}{{ site.title }}　{{ site.subtitle }}</p>
+  <nav class="footer-links" aria-label="訂閱與追蹤">
+    <a href="{{ '/feed.xml' | relative_url }}">RSS 訂閱</a>
+    <a href="https://www.youtube.com/channel/UCAZb7kYWNZmAkWssu5-4qJA" target="_blank" rel="noopener">YouTube 頻道</a>
+    <a href="https://beyond-workflow.blogspot.com/" target="_blank" rel="noopener">Blogger</a>
+  </nav>
   <p>© {{ site.time | date: '%Y' }}　以 GitHub Pages 與 Jekyll 建置</p>
 </footer>
