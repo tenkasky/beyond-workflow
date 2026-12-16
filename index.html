@@ -12,7 +12,7 @@ layout: default
 </section>
 
 <section class="band" id="notes">
-  <div class="head"><h2>學習筆記</h2><a class="more" href="{{ '/notes/' | relative_url }}">依主題看全部</a></div>
+  <div class="head"><h2>學習筆記</h2><div class="head-actions"><a class="rss-link" href="{{ '/feed.xml' | relative_url }}">RSS 訂閱</a><a class="more" href="{{ '/notes/' | relative_url }}">依主題看全部</a></div></div>
   <div class="chips" role="group" aria-label="依主題篩選">
     <button type="button" class="chip on" data-topic="">全部</button>
     {% for t in site.topics %}<button type="button" class="chip" data-topic="{{ t }}">{{ t }}</button>{% endfor %}
@@ -69,7 +69,7 @@ layout: default
     {% for v in site.data.videos %}
     <figure>
       {% include youtube.html id=v.youtube title=v.title %}
-      <figcaption><b>{{ v.title }}</b>{{ v.desc }}</figcaption>
+      <figcaption><b>{% if v.url and v.url != "" %}<a href="{{ v.url | relative_url }}">{{ v.title }}</a>{% else %}{{ v.title }}{% endif %}</b>{{ v.desc }}{% if v.url and v.url != "" %} <a class="vid-read" href="{{ v.url | relative_url }}">閱讀全文 →</a>{% endif %}</figcaption>
     </figure>
     {% endfor %}
   </div>
