@@ -22,3 +22,6 @@ permalink: /notes/:title/
 topics: [AI 實作, 讀書心得, 知識分享]
 
 exclude: [README.md, HANDOFF.md, Gemfile, Gemfile.lock]
+
+plugins:
+  - jekyll-feed
