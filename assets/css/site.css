@@ -187,3 +187,22 @@ footer.site p{margin:0}
 .work-note.prose li{margin:4px 0;color:var(--ink)}
 .work-note.prose h3,.work-note.prose h4{font-size:16px;margin:14px 0 6px;color:var(--ink)}
 .work-source{margin:16px 0 0;font-size:14px;color:var(--mute)}
+
+/* 輕量 YouTube 封面點擊載入 */
+.yt-lite{position:relative}
+.yt-lite-btn{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:#000;cursor:pointer;overflow:hidden}
+.yt-lite-btn img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease,opacity .25s ease}
+.yt-lite-btn:hover img{transform:scale(1.02);opacity:.92}
+.yt-lite-play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.yt-lite-bg{transition:fill .2s ease,fill-opacity .2s ease}
+.yt-lite-btn:hover .yt-lite-bg{fill:#ff0000;fill-opacity:1}
+
+/* 影音區文章連結與頁尾訂閱列 */
+.vid-read{display:inline-block;margin-left:6px;font-weight:500;text-decoration:none}
+.vid-read:hover{text-decoration:underline}
+.head-actions{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.rss-link{font-size:14px;font-weight:500;color:var(--deep);text-decoration:none;border:1px solid var(--line);padding:4px 12px;border-radius:999px;background:var(--bg)}
+.rss-link:hover{border-color:var(--red);color:var(--red)}
+.footer-links{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.footer-links a{color:var(--ink);text-decoration:none;font-weight:500}
+.footer-links a:hover{text-decoration:underline;color:var(--red)}
