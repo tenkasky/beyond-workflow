@@ -1,3 +1,4 @@
+<script>try{var t=localStorage.getItem("bw-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 {%- comment -%} 流程之外品牌識別 v1.0 RC1：圖示、分享封面、網址列色。頁面可在前置資料用 og_image 指定別張封面。 {%- endcomment -%}
 {% assign bw_og = page.og_image | default: '/assets/brand/og/og-mint.png' %}
 <link rel="icon" sizes="16x16 32x32 48x48" href="{{ '/assets/brand/icon/favicon.ico' | relative_url }}">
