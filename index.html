@@ -8,7 +8,10 @@ layout: default
     <p class="lede">{{ site.description }}</p>
     <a class="btn" href="#notes">從學習筆記開始</a>
   </div>
-  <div class="hero-art">{% include hero-art.svg %}</div>
+  <div class="hero-art">
+    <img class="bw-light" src="{{ '/assets/brand/svg/C6.4.svg' | relative_url }}" width="460" height="460" alt="流程之外品牌標誌：星河與金翼" loading="lazy">
+    <img class="bw-dark" src="{{ '/assets/brand/svg/C6.4-dark.svg' | relative_url }}" width="460" height="460" alt="流程之外品牌標誌：星河與金翼" loading="lazy">
+  </div>
 </section>
 
 <section class="band" id="notes">
@@ -77,7 +80,7 @@ layout: default
 
 <section class="band deep" id="about">
   <div class="about">
-    {% include logo.svg size="xl" %}
+    <img class="bw-banner" src="{{ '/assets/brand/svg/H2.1-dark.svg' | relative_url }}" width="360" height="180" alt="流程之外 Beyond Workflow 完整橫式標誌" loading="lazy">
     <div>
       <h2>關於我</h2>
       {% capture about %}{% include about.md %}{% endcapture %}{{ about | markdownify }}

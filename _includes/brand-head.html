@@ -1,0 +1,18 @@
+{%- comment -%} 流程之外品牌識別 v1.0 RC1：圖示、分享封面、網址列色。頁面可在前置資料用 og_image 指定別張封面。 {%- endcomment -%}
+{% assign bw_og = page.og_image | default: '/assets/brand/og/og-mint.png' %}
+<link rel="icon" sizes="16x16 32x32 48x48" href="{{ '/assets/brand/icon/favicon.ico' | relative_url }}">
+<link rel="icon" sizes="any" type="image/svg+xml" href="{{ '/assets/brand/icon/favicon.svg' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/brand/icon/apple-touch-icon.png' | relative_url }}">
+<link rel="manifest" href="{{ '/assets/brand/site.webmanifest' | relative_url }}">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F9F6">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10273F">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{% if page.title %}{{ page.title | escape }}｜{% endif %}{{ site.title }}">
+<meta property="og:description" content="{{ page.summary | default: site.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ bw_og | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="流程之外，星河金翼與中英文品牌主張">
+<meta name="twitter:card" content="summary_large_image">

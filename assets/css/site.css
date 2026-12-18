@@ -1,14 +1,18 @@
 /* 流程之外 Beyond Workflow：全站樣式 */
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0f1416);
-  --ink:light-dark(#16140f,#ece9e2);
-  --mute:light-dark(#5c5a54,#a4a7a2);
-  --line:light-dark(#e5e2da,#283236);
-  --tint:light-dark(#eef4f3,#141c1f);
-  --deep:light-dark(#0f4c5c,#0a2b33);
-  --deep-ink:#f4f1ea;
-  --red:light-dark(#d23a1f,#ff6d50);
+  /* 品牌色票：流程之外品牌識別 v1.0 RC1（薄荷白／深星河藍） */
+  --bg:light-dark(#F3F9F6,#10273F);
+  --ink:light-dark(#354F46,#FCF9F4);
+  --mute:light-dark(#59736A,#B5C9DB);
+  --line:light-dark(#BBD4CA,#365169);
+  --tint:light-dark(#FCFEFD,#193650);
+  --deep:light-dark(#10273F,#193650);
+  --deep-ink:#FCF9F4;
+  --gold:light-dark(#BD943F,#E4BD68);
+  --on-accent:light-dark(#ffffff,#10273F);
+  /* 沿用舊變數名稱：--red 現在是品牌的互動強調色 */
+  --red:light-dark(#087D52,#77D8CA);
   --sky1:light-dark(#0b4252,#07222a);
   --sky2:light-dark(#2a7a87,#15434d);
   --sun:light-dark(#e9542f,#ef6a45);
@@ -45,9 +49,18 @@ h3{font-size:20px}
 header.site{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:12px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
 @media (min-width:900px){header.site{position:sticky;top:0;z-index:5}}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.name{display:flex;flex-direction:column;line-height:1.2}
-.name b{font-family:var(--serif);font-size:22px}
-.name small{font-size:13px;color:var(--mute);letter-spacing:.02em}
+.bw-logo{display:block;width:clamp(180px,52vw,220px);height:auto}
+.bw-mark{width:26px;height:26px;margin-right:8px;vertical-align:-7px}
+.bw-banner{display:block;width:min(100%,360px);height:auto;flex:none}
+.bw-dot{color:var(--gold)}
+/* 品牌圖檔依深淺模式切換：跟隨系統設定，也接受 html 的 data-theme */
+.bw-dark{display:none}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .bw-light{display:none}
+  :root:not([data-theme=light]) .bw-dark{display:block}
+}
+:root[data-theme=dark] .bw-light{display:none}
+:root[data-theme=dark] .bw-dark{display:block}
 .logo{width:46px;height:46px;flex:none;color:light-dark(#0f4c5c,#8fd0da)}
 .logo.sm{width:26px;height:26px;margin-right:8px;vertical-align:-7px}
 .logo.xl{width:132px;height:132px}
@@ -58,14 +71,15 @@ header.site{display:flex;align-items:center;justify-content:space-between;gap:12
 .menu a:hover{background:var(--tint);color:var(--ink)}
 
 /* 首頁主視覺 */
-.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--deep);color:var(--deep-ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--tint);color:var(--ink);border-bottom:1px solid var(--line)}
 .hero-text{padding:clamp(36px,6vw,80px) max(5vw,16px) 28px;align-self:center}
 .hero h1{font-size:clamp(44px,8vw,84px);letter-spacing:.04em}
-.hero .en{margin:6px 0 18px;font-size:18px;opacity:.8}
+.hero .en{margin:6px 0 18px;font-size:18px;color:var(--mute)}
 .hero .lede{font-size:clamp(17px,1.8vw,20px);max-width:28em;margin:0 0 28px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}
-.btn:hover{color:#fff;filter:brightness(1.08)}
-.hero-art{display:flex;align-items:flex-end;background:var(--sky1)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:var(--on-accent);font-weight:700;text-decoration:none}
+.btn:hover{color:var(--on-accent);filter:brightness(1.08)}
+.hero-art{display:flex;align-items:center;justify-content:center;padding:8px max(5vw,16px) clamp(28px,4vw,56px)}
+.hero-art img{width:min(100%,460px);height:auto}
 .art{display:block;width:100%;height:auto}
 .art .lbl{font-family:var(--sans);font-weight:500}
 @media (min-width:860px){
@@ -120,7 +134,7 @@ figcaption b{display:block;color:var(--ink);font-family:var(--serif);font-size:2
 .video{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000}
 .video iframe{width:100%;height:100%;border:0}
 .video.empty{background:var(--deep);color:var(--deep-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:16px}
-.video.empty svg{width:64px;height:64px;color:var(--path)}
+.video.empty svg{width:64px;height:64px;color:var(--gold)}
 .video.empty span{font-weight:700;font-size:18px}
 .video.empty small{font-size:13px;opacity:.75}
 
@@ -172,15 +186,15 @@ footer.site p{margin:0}
 
 /* 作品雙版本與導聆小卡樣式 */
 .works-list{display:flex;flex-direction:column;gap:28px}
-.work-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,30px)}
-.work-head .kind{margin:0;font-size:13px;font-weight:700;color:var(--deep);letter-spacing:.04em}
+.work-card{background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,30px)}
+.work-head .kind{margin:0;font-size:13px;font-weight:700;color:var(--red);letter-spacing:.04em}
 .work-head h3{margin-top:6px;font-size:clamp(22px,2.4vw,27px)}
 .work-desc{margin:8px 0 0;color:var(--mute)}
 .work-videos{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:18px}
 .work-videos:not(.dual){max-width:720px}
 @media (min-width:820px){.work-videos.dual{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .work-subhead{font-family:var(--serif);font-size:16px;font-weight:700;margin:0 0 10px;color:var(--ink)}
-.work-note{margin-top:18px;padding:16px 20px;background:var(--tint);border-left:4px solid var(--deep);border-radius:6px;font-size:15.5px;line-height:1.75}
+.work-note{margin-top:18px;padding:16px 20px;background:var(--bg);border-left:4px solid var(--gold);border-radius:6px;font-size:15.5px;line-height:1.75}
 .work-note.prose blockquote{margin:0 0 14px;padding:4px 0 4px 16px;border-left:3px solid var(--red);font-family:var(--serif);font-size:clamp(18px,2vw,21px);line-height:1.55;color:var(--ink)}
 .work-note.prose p{margin:8px 0;color:var(--ink)}
 .work-note.prose ul{margin:10px 0 0;padding-left:20px}
@@ -201,7 +215,7 @@ footer.site p{margin:0}
 .vid-read{display:inline-block;margin-left:6px;font-weight:500;text-decoration:none}
 .vid-read:hover{text-decoration:underline}
 .head-actions{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
-.rss-link{font-size:14px;font-weight:500;color:var(--deep);text-decoration:none;border:1px solid var(--line);padding:4px 12px;border-radius:999px;background:var(--bg)}
+.rss-link{font-size:14px;font-weight:500;color:var(--red);text-decoration:none;border:1px solid var(--line);padding:4px 12px;border-radius:999px;background:var(--bg)}
 .rss-link:hover{border-color:var(--red);color:var(--red)}
 .footer-links{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .footer-links a{color:var(--ink);text-decoration:none;font-weight:500}

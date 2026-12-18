@@ -1,0 +1,17 @@
+{
+  "name": "流程之外｜Beyond Workflow",
+  "short_name": "流程之外",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "icon/wing-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon/wing-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
