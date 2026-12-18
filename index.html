@@ -69,7 +69,8 @@ layout: default
 <section class="band" id="videos">
   <div class="head"><h2>影音</h2></div>
   <div class="grid vids">
-    {% for v in site.data.videos %}
+    {% assign vids = site.data.videos | reverse %}
+    {% for v in vids %}
     <figure>
       {% include youtube.html id=v.youtube title=v.title %}
       <figcaption><b>{% if v.url and v.url != "" %}<a href="{{ v.url | relative_url }}">{{ v.title }}</a>{% else %}{{ v.title }}{% endif %}</b>{{ v.desc }}{% if v.url and v.url != "" %} <a class="vid-read" href="{{ v.url | relative_url }}">閱讀全文 →</a>{% endif %}</figcaption>
